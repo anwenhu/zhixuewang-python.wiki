@@ -1,1 +1,1 @@
-Welcome to the zhixuewang wiki!
+# 特性
